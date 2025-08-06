@@ -1,0 +1,64 @@
+/* Global Styles */
+body {
+  background-color: #000;
+  color: #0f0;
+  font-family: monospace;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+/* Header Styles */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #111;
+  padding: 10px 20px;
+}
+
+/* Logo Image */
+#logo {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+/* Canvas Game Area */
+canvas {
+  background-color: #222;
+  border: 2px solid #0f0;
+  margin-top: 20px;
+}
+
+/* Mint Button */
+#mint {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background-color: #0f0;
+  color: #000;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+#mint:hover {
+  background-color: #9f9;
+}
+
+/* Connect Wallet Button */
+#connect {
+  padding: 10px 20px;
+  background-color: #0f0;
+  color: #000;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+#connect:hover {
+  background-color: #9f9;
+}
+
